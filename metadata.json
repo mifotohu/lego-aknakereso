@@ -1,0 +1,6 @@
+{
+  "name": "Lego Aknakereső",
+  "description": "A classic minesweeper game with a fun Lego theme. Uncover the bricks but be careful not to step on a Lego minifigure! Choose your difficulty and try to clear the board as fast as you can.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
